@@ -1,4 +1,4 @@
-class Day1 {
+class SecondLargest {
     public int secondLargestElement(int[] nums) {
     int lar=nums[0];
     int sl=-1;
